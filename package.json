@@ -1,21 +1,23 @@
 {
-  "name": "uts_tst",
+  "name": "ovo-backend-api",
   "version": "1.0.0",
+  "description": "OVO Payment API Backend",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
+    "dev": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": ["ovo", "payment", "api"],
   "author": "",
   "license": "ISC",
-  "description": "",
   "engines": {
-    "node": ">=14"
+    "node": "18.x",
+    "npm": "9.x"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^5.1.0",
-    "uuid": "^13.0.0"
+    "cors": "2.8.5",
+    "express": "5.1.0",
+    "uuid": "11.0.3"
   }
 }
